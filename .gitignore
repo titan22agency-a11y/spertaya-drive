@@ -1,0 +1,7 @@
+.claude/
+node_modules/
+.env*
+brand/mask.bin
+brand/logo-cmyk.jpg
+brand/menu-2-rot.png
+docs/review-brief.md
